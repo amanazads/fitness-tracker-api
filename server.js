@@ -51,8 +51,8 @@ const startServer = async () => {
 
     app.listen(PORT, () => {
       console.log('');
-      console.log('🏋️  FITNESS CHALLENGE TRACKER API - RUNNING 🏋️');
-      console.log(`📍 Server: http://localhost:${PORT}`);
+      console.log('FITNESS CHALLENGE TRACKER API - RUNNING');
+      console.log(`Server: http://localhost:${PORT}`);
       console.log('');
     });
   } catch (error) {
